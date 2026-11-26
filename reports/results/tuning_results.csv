@@ -1,0 +1,10 @@
+model,default_cv_roc_auc,tuned_cv_roc_auc,tuned_cv_std,settings_tried,best_params
+Dummy (majority class),0.5,0.5,0.0,1,{}
+Logistic Regression,0.8366179401993356,0.8376818936877077,0.031548553131870306,40,"{""C"": 0.0745934328572655, ""class_weight"": null}"
+Naive Bayes,0.8267419712070874,0.8271616832779624,0.03173146145690509,25,"{""var_smoothing"": 0.03601046734447532}"
+Decision Tree,0.6838803986710964,0.8160454042081949,0.0360740580040263,60,"{""class_weight"": null, ""criterion"": ""entropy"", ""max_depth"": 5, ""min_samples_leaf"": 34}"
+K-Nearest Neighbours,0.7976611295681062,0.835609357696567,0.03471478845798022,50,"{""n_neighbors"": 22, ""p"": 2, ""weights"": ""distance""}"
+SVM (RBF),0.820263565891473,0.8404446290143965,0.0314200281807817,50,"{""C"": 78.52755494724258, ""class_weight"": null, ""gamma"": 0.006672367170464205}"
+Random Forest,0.8157117940199337,0.8362768549280177,0.03649307023270454,30,"{""class_weight"": null, ""max_depth"": 5, ""max_features"": ""sqrt"", ""min_samples_leaf"": 6, ""n_estimators"": 367}"
+Gradient Boosting,0.8012738095238094,0.8345651993355482,0.033928051057614275,40,"{""class_weight"": ""balanced"", ""l2_regularization"": 2.8340904295147746, ""learning_rate"": 0.04983460221146937, ""max_depth"": 3, ""max_iter"": 82, ""min_samples_leaf"": 57}"
+XGBoost,0.7873911960132891,0.8389404761904761,0.03602208660442071,50,"{""colsample_bytree"": 0.7554709158757928, ""learning_rate"": 0.013604651830782358, ""max_depth"": 2, ""min_child_weight"": 8, ""n_estimators"": 266, ""reg_lambda"": 0.08460056107201558, ""scale_pos_weight"": 1.87, ""subsample"": 0.7103996728090174}"

@@ -1,0 +1,7 @@
+split,band,people,with_diabetes,observed_rate
+train (out-of-fold),Low,316,42,0.13291139240506328
+train (out-of-fold),Moderate,167,69,0.41317365269461076
+train (out-of-fold),High,131,103,0.7862595419847328
+test,Low,79,12,0.1518987341772152
+test,Moderate,39,18,0.46153846153846156
+test,High,36,24,0.6666666666666666

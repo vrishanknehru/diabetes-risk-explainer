@@ -1,0 +1,4 @@
+group,glucose_only_roc_auc
+Pima held-out test,0.7649999999999999
+NHANES women 21+,0.8778278613811314
+NHANES all adults 21+,0.8908824429761731

@@ -1,0 +1,13 @@
+feature_set,n_features,model,cv_roc_auc,cv_std
+All 8 features,8,Logistic Regression,0.8417372646733111,0.029356536411226812
+All 8 features,8,Random Forest,0.8335528792912514,0.03447505615446806
+"Friendly 6 (no skin fold, no pedigree)",6,Logistic Regression,0.8366179401993356,0.031065350580824228
+"Friendly 6 (no skin fold, no pedigree)",6,Random Forest,0.830642580287929,0.03560147751221117
+Friendly 6 + pedigree,7,Logistic Regression,0.8429191583610188,0.028907144362213984
+Friendly 6 + pedigree,7,Random Forest,0.836202934662237,0.033979159028047344
+Shared with NHANES (5),5,Logistic Regression,0.8380553709856035,0.030191347201577408
+Shared with NHANES (5),5,Random Forest,0.8315379291251385,0.03507049340045739
+"Glucose, BMI, Age",3,Logistic Regression,0.8364180509413066,0.03414698276701964
+"Glucose, BMI, Age",3,Random Forest,0.8286489479512735,0.034471993272249694
+Glucose only,1,Logistic Regression,0.7982378183831672,0.035002050127128474
+Glucose only,1,Random Forest,0.7422452934662236,0.038894060104844135

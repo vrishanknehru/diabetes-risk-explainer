@@ -1,0 +1,45 @@
+{
+  "pima": {
+    "rows": 768,
+    "positive": 268,
+    "positive_rate": 0.349,
+    "duplicate_rows": 0,
+    "missing_count": {
+      "Pregnancies": 0,
+      "Glucose": 5,
+      "BloodPressure": 35,
+      "SkinThickness": 227,
+      "Insulin": 374,
+      "BMI": 11,
+      "DiabetesPedigreeFunction": 0,
+      "Age": 0
+    },
+    "missing_percent": {
+      "Pregnancies": 0.0,
+      "Glucose": 0.7,
+      "BloodPressure": 4.6,
+      "SkinThickness": 29.6,
+      "Insulin": 48.7,
+      "BMI": 1.4,
+      "DiabetesPedigreeFunction": 0.0,
+      "Age": 0.0
+    }
+  },
+  "nhanes_all_adults": {
+    "rows": 10625,
+    "positive": 428,
+    "positive_rate": 0.0403,
+    "missing_percent": {
+      "Pregnancies": 3.4,
+      "Glucose": 0.0,
+      "BloodPressure": 2.3,
+      "BMI": 0.8,
+      "Age": 0.0
+    }
+  },
+  "nhanes_women": {
+    "rows": 5351,
+    "positive": 198,
+    "positive_rate": 0.037
+  }
+}

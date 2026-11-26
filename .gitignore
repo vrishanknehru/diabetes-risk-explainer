@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data is re-created by: python -m src.download_data && python -m src.preprocess
+data/raw/
+data/processed/
+
+# Secrets and local settings
+.env
+*.env
+.streamlit/secrets.toml
+.claude/
+
+# OS and editor files
+.DS_Store
+~$*
+.vscode/
+.idea/

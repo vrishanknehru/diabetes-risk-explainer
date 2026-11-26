@@ -1,0 +1,90 @@
+{
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "Insulin",
+    "BMI",
+    "Age"
+  ],
+  "model_name": "Logistic Regression",
+  "imputer": "median",
+  "calibration": "sigmoid",
+  "screening_threshold": 0.287,
+  "high_risk_cut": 0.6,
+  "training_rows": 614,
+  "test_rows": 154,
+  "training_positive_rate": 0.3485342019543974,
+  "out_of_fold_metrics": {
+    "accuracy": 0.7263843648208469,
+    "precision": 0.5771812080536913,
+    "recall": 0.8037383177570093,
+    "specificity": 0.685,
+    "f1": 0.671875,
+    "roc_auc": 0.8410981308411214,
+    "pr_auc": 0.7250579961471083,
+    "brier": 0.1523218497317051,
+    "tp": 172,
+    "fp": 126,
+    "tn": 274,
+    "fn": 42
+  },
+  "training_ranges": {
+    "Pregnancies": [
+      0.0,
+      17.0
+    ],
+    "Glucose": [
+      56.0,
+      199.0
+    ],
+    "BloodPressure": [
+      24.0,
+      122.0
+    ],
+    "Insulin": [
+      15.0,
+      744.0
+    ],
+    "BMI": [
+      18.2,
+      67.1
+    ],
+    "Age": [
+      21.0,
+      81.0
+    ]
+  },
+  "training_medians": {
+    "Pregnancies": 3.0,
+    "Glucose": 117.0,
+    "BloodPressure": 72.0,
+    "Insulin": 125.0,
+    "BMI": 32.4,
+    "Age": 29.0
+  },
+  "feature_decision": {
+    "chosen_features": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "Insulin",
+      "BMI",
+      "Age"
+    ],
+    "auc_loss_of_friendly_subset": 0.005119324473975562,
+    "tolerance": 0.01,
+    "reason": "friendly subset is within the tolerance of all 8 features"
+  },
+  "model_choice": {
+    "highest_cv_model": "SVM (RBF)",
+    "one_standard_error": 0.014051463773437385,
+    "cutoff": 0.8263931652409592,
+    "chosen_model": "Logistic Regression"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "scikit-learn": "1.9.1"
+  },
+  "seed": 42
+}

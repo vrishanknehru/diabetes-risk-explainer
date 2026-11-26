@@ -1,0 +1,12 @@
+{
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "BMI",
+    "Age"
+  ],
+  "screening_threshold": 0.285,
+  "model": "Logistic Regression",
+  "calibration": "sigmoid"
+}
