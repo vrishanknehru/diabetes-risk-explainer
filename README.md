@@ -52,7 +52,7 @@ source .venv/bin/activate
 The trained model is included, so the app and the tests run straight away:
 
 ```bash
-streamlit run app/streamlit_app.py
+streamlit run app/streamlit_app.py --server.address localhost
 ```
 
 ```bash

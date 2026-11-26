@@ -118,7 +118,7 @@ measure slightly different things.
 Start the app from the project folder:
 
 ```bash
-.venv/bin/streamlit run app/streamlit_app.py
+.venv/bin/streamlit run app/streamlit_app.py --server.address localhost
 ```
 
 | Step | Type in | You should see | Say |

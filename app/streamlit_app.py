@@ -1,7 +1,7 @@
 """Diabetes risk explainer.
 
-Run from the project root:  streamlit run app/streamlit_app.py
-Nothing typed into this app is saved or sent anywhere.
+Run from the project root:  streamlit run app/streamlit_app.py --server.address localhost
+The app does not save what you type. It is held in the server's memory for your session only.
 """
 import math
 import sys
@@ -39,7 +39,7 @@ def load_explainer() -> Explainer:
     return Explainer(joblib.load(config.MODEL_DIR / "model.joblib"))
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, scope="session", max_entries=20)
 def explain(person_items: tuple) -> dict:
     return load_explainer().explain(dict(person_items))
 
